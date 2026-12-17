@@ -39,7 +39,7 @@ StudyPlanner/
 5. Explore the Student Study Planner.
 
 ## 🔗 Project Pages
-
+Working Link: https://sakshikule-323.github.io/Student-Study-Planner/
 - [🏠 Open Dashboard](index.html)
 - [✅ Open Daily Task Tracker](daily-tasks.html)
 - [🎨 View CSS Styling](style.css)
