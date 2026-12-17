@@ -1,0 +1,102 @@
+
+/* Whole Page */
+body {
+    background-color: #f5f0ff;
+    font-family: Arial;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Sidebar */
+aside {
+    background-color: #6c4ab6;
+    color: white;
+    width: 200px;
+    padding: 20px;
+    float: left;
+    min-height: 700px;
+    border-radius: 15px;
+}
+
+aside a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+}
+
+aside a:hover {
+    background-color: #9875d5;
+}
+
+/* Main Content */
+main {
+    margin-left: 260px;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* All Sections */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+}
+
+/* Cards */
+article {
+    background-color: #eee7ff;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Headings */
+h1 {
+    color: #6c4ab6;
+}
+
+h2 {
+    color: #6c4ab6;
+}
+
+/* Footer */
+footer {
+    
+    background-color: #6c4ab6;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 15px;
+}
+
+/* Daily Task Checkbox */
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #6c4ab6;
+    cursor: pointer;
+}
+
+/* Task Text */
+
+article p {
+    font-size: 16px;
+    padding: 8px;
+}
+
+/* Task Hover Effect */
+
+article:hover {
+    background-color: #e3d8ff;
+    transition: 0.3s;
+}
